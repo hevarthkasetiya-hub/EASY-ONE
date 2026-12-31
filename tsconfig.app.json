@@ -17,5 +17,5 @@
     "noUnusedParameters": false,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["App.tsx", "main.tsx"]
+ "include": ["App.tsx", "main.tsx"]
 }
